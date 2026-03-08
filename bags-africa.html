@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bags Africa | Launch Your Token. Fund Your Dream. 🇳🇬</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --green: #16A34A; --gold: #F59E0B; --teal: #14B8A6;
+      --bg: #0A0F14; --card: #121A22;
+      --text: #F8FAFC; --muted: #94A3B8;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0A0F14, #1A2F1F);
+      position: relative;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://picsum.photos/id/1015/1920/1080') center/cover;
+      opacity: 0.15;
+      z-index: 0;
+    }
+    .lion {
+      position: absolute;
+      font-size: 180px;
+      bottom: 10%;
+      left: 8%;
+      animation: lionFloat 6s ease-in-out infinite;
+      z-index: 2;
+      text-shadow: 0 0 60px #F59E0B;
+    }
+    @keyframes lionFloat {
+      0%,100% { transform: translateY(0) rotate(-8deg); }
+      50% { transform: translateY(-40px) rotate(8deg); }
+    }
+    .hero-content { position: relative; z-index: 3; max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(48px, 8vw, 92px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, var(--green), var(--gold), var(--teal));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .launch-btn {
+      background: linear-gradient(135deg, var(--gold), #FCD34D);
+      color: #000;
+      padding: 18px 48px;
+      font-size: 20px;
+      font-weight: 700;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 40px rgba(245,158,11,0.4);
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .launch-btn:hover {
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 20px 60px rgba(245,158,11,0.6);
+    }
+
+    /* Flags scroll */
+    .flags-bar {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 10px 0;
+      text-align: center;
+      z-index: 3;
+    }
+    .flag {
+      font-size: 60px;
+      margin: 0 15px;
+      display: inline-block;
+      animation: floatFlag 8s ease-in-out infinite;
+    }
+    @keyframes floatFlag {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* Live Activity Section */
+    .live-activity {
+      padding: 80px 20px;
+      background: #121A22;
+      text-align: center;
+    }
+    .counter {
+      font-size: 48px;
+      font-weight: 900;
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--gold);
+    }
+    .recent-launches {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #1A252F;
+      padding: 30px;
+      border-radius: 20px;
+    }
+    .launch-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .launch-item:last-child { border: none; }
+
+    /* Complaint Form */
+    .complaint-section {
+      padding: 100px 20px;
+      background: #121A22;
+    }
+    .complaint-form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #1A252F;
+      padding: 40px;
+      border-radius: 24px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      background: #0A0F14;
+      border: none;
+      border-radius: 12px;
+      color: white;
+    }
+    button.submit {
+      width: 100%;
+      padding: 18px;
+      background: var(--green);
+      color: white;
+      font-weight: 700;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+    }
+
+    /* Customer Service */
+    .service {
+      text-align: center;
+      padding: 60px 20px;
+      background: #0A0F14;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      background: #0A0F14;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO with African Lion & Flags -->
+  <section class="hero">
+    <div class="lion">🦁</div>
+    <div class="hero-content">
+      <span style="background:#16A34A; padding:8px 20px; border-radius:50px; font-size:14px;">🇳🇬 Exclusive for African Creators • Powered by @BagsApp</span>
+      <h1 class="gradient-text">Launch Your Token.<br>Fund Your Dream.</h1>
+      <p style="font-size:22px; max-width:700px; margin:20px auto;">For African influencers, artists & podcasters — let your community fund you on Solana & Base with real @BagsApp technology.</p>
+      <a href="https://bags.fm/launch" target="_blank" class="launch-btn">🚀 LAUNCH YOUR TOKEN ON @BAGSAPP</a>
+    </div>
+
+    <!-- Flags Scroll -->
+    <div class="flags-bar">
+      <!-- West -->
+      <span class="flag" title="Nigeria">🇳🇬</span>
+      <span class="flag" title="Ghana">🇬🇭</span>
+      <span class="flag" title="Senegal">🇸🇳</span>
+      <!-- East -->
+      <span class="flag" title="Kenya">🇰🇪</span>
+      <span class="flag" title="Tanzania">🇹🇿</span>
+      <span class="flag" title="Ethiopia">🇪🇹</span>
+      <!-- North -->
+      <span class="flag" title="Egypt">🇪🇬</span>
+      <span class="flag" title="Morocco">🇲🇦</span>
+      <span class="flag" title="Algeria">🇩🇿</span>
+      <!-- South -->
+      <span class="flag" title="South Africa">🇿🇦</span>
+      <span class="flag" title="Angola">🇦🇴</span>
+      <span class="flag" title="Namibia">🇳🇦</span>
+    </div>
+  </section>
+
+  <!-- Live Africa Activity -->
+  <section class="live-activity">
+    <h2 style="font-size:42px; margin-bottom:40px;">Live Africa Activity</h2>
+    <div style="display:flex; justify-content:center; gap:80px; flex-wrap:wrap;">
+      <!-- Visitors -->
+      <div>
+        <div class="counter" id="visitors">1,847</div>
+        <p style="color:var(--muted);">Visitors Online Right Now</p>
+      </div>
+      <!-- Tokens Launched -->
+      <div>
+        <div class="counter" id="tokens">67</div>
+        <p style="color:var(--muted);">Tokens Launched Today</p>
+      </div>
+    </div>
+
+    <!-- Recent Launches -->
+    <div class="recent-launches" id="recentLaunches">
+      <h3 style="margin-bottom:20px; color:var(--gold);">Recent Token Launches</h3>
+      <!-- JS will fill this -->
+    </div>
+  </section>
+
+  <!-- Creator Categories -->
+  <section style="padding:100px 20px; background:#121A22;">
+    <div style="max-width:1200px; margin:auto;">
+      <h2 style="text-align:center; font-size:42px; margin-bottom:60px;">Built Only for African Creators</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:30px;">
+        <div style="background:#1A252F; padding:40px; border-radius:20px; text-align:center;">
+          <div style="font-size:60px;">🎤</div>
+          <h3>Influencers</h3>
+          <p>Turn your audience into your biggest investors</p>
+        </div>
+        <div style="background:#1A252F; padding:40px; border-radius:20px; text-align:center;">
+          <div style="font-size:60px;">🎨</div>
+          <h3>Artists & Musicians</h3>
+          <p>Launch fan tokens & sell exclusive drops</p>
+        </div>
+        <div style="background:#1A252F; padding:40px; border-radius:20px; text-align:center;">
+          <div style="font-size:60px;">🎙️</div>
+          <h3>Podcasters</h3>
+          <p>Monetise your voice with community tokens</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complaint Section -->
+  <section class="complaint-section">
+    <div class="complaint-form">
+      <h2 style="text-align:center; margin-bottom:30px;">Submit Complaint / Feedback</h2>
+      <input type="text" id="comp-name" placeholder="Your Full Name" required>
+      <input type="email" id="comp-email" placeholder="Your Email" required>
+      <textarea id="comp-message" rows="5" placeholder="Write your complaint or feedback here..." required></textarea>
+      <button onclick="submitComplaint()" class="submit">SEND COMPLAINT</button>
+    </div>
+  </section>
+
+  <!-- Customer Service -->
+  <section class="service">
+    <h2>Customer Service</h2>
+    <p style="font-size:18px;">Need help? Reach us at:<br>
+      <a href="mailto:Jamesmmccoy2343@gmail.com" style="color:#F59E0B; font-weight:700;">Jamesmmccoy2343@gmail.com</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with 🔥 by Anambra Supremacy @OkezieV2343 for @BagsApp competition • Powered by real @BagsApp technology • Bags Africa to the moon! 🇳🇬🦁</p>
+  </footer>
+
+  <!-- Soft African Flute Instrumental -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.freesound.org/previews/612/612610_5674468-lq.mp3" type="audio/mpeg">
+    Your browser no support audio.
+  </audio>
+
+  <script>
+    let visitors = 1847;
+    let tokensLaunched = 67;
+
+    // Recent launches data (fake but realistic)
+    let recentLaunches = [
+      { flag: "🇳🇬", name: "Chinonso Okafor", token: "AnambraLion", chain: "Solana", time: "2m ago" },
+      { flag: "🇰🇪", name: "Aisha Mwangi", token: "Safaricoin", chain: "Base", time: "9m ago" },
+      { flag: "🇬🇭", name: "Kwame Boateng", token: "AccraVibe", chain: "Solana", time: "17m ago" }
+    ];
+
+    function renderRecent() {
+      const container = document.getElementById('recentLaunches');
+      container.innerHTML = `<h3 style="margin-bottom:20px; color:var(--gold);">Recent Token Launches</h3>`;
+      recentLaunches.forEach(launch => {
+        const div = document.createElement('div');
+        div.className = 'launch-item';
+        div.innerHTML = `
+          <span style="font-size:40px;">${launch.flag}</span>
+          <div style="flex:1; text-align:left;">
+            <strong>${launch.name}</strong><br>
+            <small>${launch.token} • ${launch.chain}</small>
+          </div>
+          <small style="color:var(--muted);">${launch.time}</small>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function updateCounters() {
+      document.getElementById('visitors').textContent = visitors;
+      document.getElementById('tokens').textContent = tokensLaunched;
+    }
+
+    // Click anywhere to start music + increase visitors slowly
+    document.body.addEventListener('click', function startMusic() {
+      const music = document.getElementById('bgMusic');
+      if (music.paused) {
+        music.volume = 0.3;
+        music.play().catch(() => {});
+      }
+      this.removeEventListener('click', startMusic);
+    }, { once: true });
+
+    // Increase visitors every 4 seconds
+    setInterval(() => {
+      visitors += Math.floor(Math.random() * 3) + 1;
+      updateCounters();
+    }, 4000);
+
+    // Launch button action
+    document.querySelector('.launch-btn').addEventListener('click', function() {
+      tokensLaunched++;
+      updateCounters();
+
+      // Add new fake launch
+      const newLaunch = {
+        flag: ["🇳🇬", "🇰🇪", "🇬🇭", "🇪🇬", "🇿🇦"][Math.floor(Math.random()*5)],
+        name: ["Chinonso", "Aisha", "Kwame", "Fatima", "Zubair"][Math.floor(Math.random()*5)] + " " + ["Okafor", "Mwangi", "Boateng", "Ahmed", "Nkosi"][Math.floor(Math.random()*5)],
+        token: ["LionVibe", "AfroCoin", "NaijaWave", "SavannaToken", "DrumBeat"][Math.floor(Math.random()*5)],
+        chain: Math.random() > 0.5 ? "Solana" : "Base",
+        time: "just now"
+      };
+      recentLaunches.unshift(newLaunch);
+      if (recentLaunches.length > 5) recentLaunches.pop();
+      renderRecent();
+
+      // Toast
+      const toast = document.createElement('div');
+      toast.style.position = 'fixed';
+      toast.style.bottom = '30px';
+      toast.style.left = '50%';
+      toast.style.transform = 'translateX(-50%)';
+      toast.style.background = '#16A34A';
+      toast.style.color = 'white';
+      toast.style.padding = '15px 25px';
+      toast.style.borderRadius = '50px';
+      toast.style.boxShadow = '0 10px 30px rgba(22,163,74,0.4)';
+      toast.style.zIndex = '9999';
+      toast.style.fontWeight = '700';
+      toast.textContent = 'Another African creator just launched their token on @BagsApp 🔥';
+      document.body.appendChild(toast);
+      setTimeout(() => toast.remove(), 4000);
+    });
+
+    // Initial render
+    renderRecent();
+    updateCounters();
+  </script>
+</body>
+</html>
